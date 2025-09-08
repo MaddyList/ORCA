@@ -1,0 +1,7 @@
+"C:\ORCA_6.1.0\orca.exe" zno.inp > zno.out
+
+"C:\ORCA_6.1.0\orca.exe" GA_Zn.inp > GA_Zn.out
+
+"C:\ORCA_6.1.0\orca.exe" GA.inp > GA.out
+
+! opt B3LYP freq 6-31g(d) LargePrint 
